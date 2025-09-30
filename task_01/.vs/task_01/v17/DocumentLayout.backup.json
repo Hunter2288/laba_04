@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\EbaPb2007\\Desktop\\C#\\laba_04\\task_01\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F248BC82-2949-44B5-9952-59A8CA9C2C6C}|task_01\\task_01.csproj|c:\\users\\ebapb2007\\desktop\\c#\\laba_04\\task_01\\task_01\\rectangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F248BC82-2949-44B5-9952-59A8CA9C2C6C}|task_01\\task_01.csproj|solutionrelative:task_01\\rectangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F248BC82-2949-44B5-9952-59A8CA9C2C6C}|task_01\\task_01.csproj|c:\\users\\ebapb2007\\desktop\\c#\\laba_04\\task_01\\task_01\\point.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F248BC82-2949-44B5-9952-59A8CA9C2C6C}|task_01\\task_01.csproj|solutionrelative:task_01\\point.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F248BC82-2949-44B5-9952-59A8CA9C2C6C}|task_01\\task_01.csproj|c:\\users\\ebapb2007\\desktop\\c#\\laba_04\\task_01\\task_01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F248BC82-2949-44B5-9952-59A8CA9C2C6C}|task_01\\task_01.csproj|solutionrelative:task_01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Rectangle.cs",
+              "DocumentMoniker": "C:\\Users\\EbaPb2007\\Desktop\\C#\\laba_04\\task_01\\task_01\\Rectangle.cs",
+              "RelativeDocumentMoniker": "task_01\\Rectangle.cs",
+              "ToolTip": "C:\\Users\\EbaPb2007\\Desktop\\C#\\laba_04\\task_01\\task_01\\Rectangle.cs",
+              "RelativeToolTip": "task_01\\Rectangle.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA7wBsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T07:24:37.281Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Point.cs",
+              "DocumentMoniker": "C:\\Users\\EbaPb2007\\Desktop\\C#\\laba_04\\task_01\\task_01\\Point.cs",
+              "RelativeDocumentMoniker": "task_01\\Point.cs",
+              "ToolTip": "C:\\Users\\EbaPb2007\\Desktop\\C#\\laba_04\\task_01\\task_01\\Point.cs",
+              "RelativeToolTip": "task_01\\Point.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T07:24:00.955Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\EbaPb2007\\Desktop\\C#\\laba_04\\task_01\\task_01\\Program.cs",
+              "RelativeDocumentMoniker": "task_01\\Program.cs",
+              "ToolTip": "C:\\Users\\EbaPb2007\\Desktop\\C#\\laba_04\\task_01\\task_01\\Program.cs",
+              "RelativeToolTip": "task_01\\Program.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T07:22:25.714Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

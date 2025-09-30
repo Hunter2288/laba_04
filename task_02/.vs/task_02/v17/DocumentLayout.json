@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\EbaPb2007\\Desktop\\C#\\laba_04\\task_02\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E9E4A6DB-4FE9-4742-A3B5-0649C302A8D6}|task_02\\task_02.csproj|c:\\users\\ebapb2007\\desktop\\c#\\laba_04\\task_02\\task_02\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9E4A6DB-4FE9-4742-A3B5-0649C302A8D6}|task_02\\task_02.csproj|solutionrelative:task_02\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9E4A6DB-4FE9-4742-A3B5-0649C302A8D6}|task_02\\task_02.csproj|c:\\users\\ebapb2007\\desktop\\c#\\laba_04\\task_02\\task_02\\pricecalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9E4A6DB-4FE9-4742-A3B5-0649C302A8D6}|task_02\\task_02.csproj|solutionrelative:task_02\\pricecalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PriceCalculator.cs",
+              "DocumentMoniker": "C:\\Users\\EbaPb2007\\Desktop\\C#\\laba_04\\task_02\\task_02\\PriceCalculator.cs",
+              "RelativeDocumentMoniker": "task_02\\PriceCalculator.cs",
+              "ToolTip": "C:\\Users\\EbaPb2007\\Desktop\\C#\\laba_04\\task_02\\task_02\\PriceCalculator.cs",
+              "RelativeToolTip": "task_02\\PriceCalculator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAYwBwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T08:25:09.14Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\EbaPb2007\\Desktop\\C#\\laba_04\\task_02\\task_02\\Program.cs",
+              "RelativeDocumentMoniker": "task_02\\Program.cs",
+              "ToolTip": "C:\\Users\\EbaPb2007\\Desktop\\C#\\laba_04\\task_02\\task_02\\Program.cs",
+              "RelativeToolTip": "task_02\\Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwCYAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T08:01:42.731Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

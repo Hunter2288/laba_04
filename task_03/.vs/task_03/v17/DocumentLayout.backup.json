@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\EbaPb2007\\Desktop\\C#\\laba_04\\task_03\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E4B00092-906A-4227-8490-0C6B15C491D4}|task_03\\task_03.csproj|c:\\users\\ebapb2007\\desktop\\c#\\laba_04\\task_03\\task_03\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4B00092-906A-4227-8490-0C6B15C491D4}|task_03\\task_03.csproj|solutionrelative:task_03\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4B00092-906A-4227-8490-0C6B15C491D4}|task_03\\task_03.csproj|c:\\users\\ebapb2007\\desktop\\c#\\laba_04\\task_03\\task_03\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4B00092-906A-4227-8490-0C6B15C491D4}|task_03\\task_03.csproj|solutionrelative:task_03\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4B00092-906A-4227-8490-0C6B15C491D4}|task_03\\task_03.csproj|c:\\users\\ebapb2007\\desktop\\c#\\laba_04\\task_03\\task_03\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4B00092-906A-4227-8490-0C6B15C491D4}|task_03\\task_03.csproj|solutionrelative:task_03\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4B00092-906A-4227-8490-0C6B15C491D4}|task_03\\task_03.csproj|c:\\users\\ebapb2007\\desktop\\c#\\laba_04\\task_03\\task_03\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4B00092-906A-4227-8490-0C6B15C491D4}|task_03\\task_03.csproj|solutionrelative:task_03\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4B00092-906A-4227-8490-0C6B15C491D4}|task_03\\task_03.csproj|c:\\users\\ebapb2007\\desktop\\c#\\laba_04\\task_03\\task_03\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4B00092-906A-4227-8490-0C6B15C491D4}|task_03\\task_03.csproj|solutionrelative:task_03\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Room.cs",
+              "DocumentMoniker": "C:\\Users\\EbaPb2007\\Desktop\\C#\\laba_04\\task_03\\task_03\\Room.cs",
+              "RelativeDocumentMoniker": "task_03\\Room.cs",
+              "ToolTip": "C:\\Users\\EbaPb2007\\Desktop\\C#\\laba_04\\task_03\\task_03\\Room.cs",
+              "RelativeToolTip": "task_03\\Room.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAIwB4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T15:25:32Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Doctor.cs",
+              "DocumentMoniker": "C:\\Users\\EbaPb2007\\Desktop\\C#\\laba_04\\task_03\\task_03\\Doctor.cs",
+              "RelativeDocumentMoniker": "task_03\\Doctor.cs",
+              "ToolTip": "C:\\Users\\EbaPb2007\\Desktop\\C#\\laba_04\\task_03\\task_03\\Doctor.cs",
+              "RelativeToolTip": "task_03\\Doctor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T19:34:56.283Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Patient.cs",
+              "DocumentMoniker": "C:\\Users\\EbaPb2007\\Desktop\\C#\\laba_04\\task_03\\task_03\\Patient.cs",
+              "RelativeDocumentMoniker": "task_03\\Patient.cs",
+              "ToolTip": "C:\\Users\\EbaPb2007\\Desktop\\C#\\laba_04\\task_03\\task_03\\Patient.cs",
+              "RelativeToolTip": "task_03\\Patient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T16:48:28.297Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Department.cs",
+              "DocumentMoniker": "C:\\Users\\EbaPb2007\\Desktop\\C#\\laba_04\\task_03\\task_03\\Department.cs",
+              "RelativeDocumentMoniker": "task_03\\Department.cs",
+              "ToolTip": "C:\\Users\\EbaPb2007\\Desktop\\C#\\laba_04\\task_03\\task_03\\Department.cs",
+              "RelativeToolTip": "task_03\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T15:32:47.361Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\EbaPb2007\\Desktop\\C#\\laba_04\\task_03\\task_03\\Program.cs",
+              "RelativeDocumentMoniker": "task_03\\Program.cs",
+              "ToolTip": "C:\\Users\\EbaPb2007\\Desktop\\C#\\laba_04\\task_03\\task_03\\Program.cs",
+              "RelativeToolTip": "task_03\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T15:07:09.273Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
